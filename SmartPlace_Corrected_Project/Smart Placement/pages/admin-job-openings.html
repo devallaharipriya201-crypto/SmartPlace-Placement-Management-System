@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Job Openings</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    ADMIN PORTAL
+                </p>
+
+                <h1>
+                    Job Openings 💼
+                </h1>
+
+                <p class="header-description">
+                    View and manage current placement job openings.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- JOB OPENINGS -->
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                JOB MANAGEMENT
+            </span>
+
+            <h2>
+                Available Job Openings
+            </h2>
+
+            <br>
+
+
+            <!-- JOB 1 -->
+
+            <div class="admin-job-card">
+
+                <h3>
+                    Software Developer
+                </h3>
+
+                <p>
+                    🏢 ABC Technologies
+                </p>
+
+                <p>
+                    📍 Hyderabad
+                </p>
+
+                <p>
+                    💰 ₹6–8 LPA
+                </p>
+
+                <p>
+                    🎓 Minimum CGPA: 7.0
+                </p>
+
+                <p>
+                    🛠 Skills: Java, C++, DSA
+                </p>
+
+                <button
+                    onclick="viewJob('Software Developer')">
+
+                    View Job
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- JOB 2 -->
+
+            <div class="admin-job-card">
+
+                <h3>
+                    Java Developer
+                </h3>
+
+                <p>
+                    🏢 TechNova Solutions
+                </p>
+
+                <p>
+                    📍 Bangalore
+                </p>
+
+                <p>
+                    💰 ₹5–7 LPA
+                </p>
+
+                <p>
+                    🎓 Minimum CGPA: 7.5
+                </p>
+
+                <p>
+                    🛠 Skills: Java, SQL, Spring
+                </p>
+
+                <button
+                    onclick="viewJob('Java Developer')">
+
+                    View Job
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- JOB 3 -->
+
+            <div class="admin-job-card">
+
+                <h3>
+                    Web Developer
+                </h3>
+
+                <p>
+                    🏢 Innovate Systems
+                </p>
+
+                <p>
+                    📍 Chennai
+                </p>
+
+                <p>
+                    💰 ₹4–6 LPA
+                </p>
+
+                <p>
+                    🎓 Minimum CGPA: 6.5
+                </p>
+
+                <p>
+                    🛠 Skills: HTML, CSS, JavaScript
+                </p>
+
+                <button
+                    onclick="viewJob('Web Developer')">
+
+                    View Job
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK -->
+
+            <button
+                onclick="goBack()"
+                style="
+                    padding:12px 22px;
+                    border:none;
+                    border-radius:10px;
+                    cursor:pointer;
+                ">
+
+                ← Back to Admin Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function viewJob(role) {
+
+            alert(
+                "You selected job opening: " + role
+            );
+
+        }
+
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/admin-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

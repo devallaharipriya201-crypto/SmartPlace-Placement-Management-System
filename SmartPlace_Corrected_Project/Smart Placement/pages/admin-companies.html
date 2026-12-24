@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Companies</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    ADMIN PORTAL
+                </p>
+
+                <h1>
+                    Companies 🏢
+                </h1>
+
+                <p class="header-description">
+                    View companies registered for campus placements.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- COMPANIES -->
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                COMPANY MANAGEMENT
+            </span>
+
+            <h2>
+                Registered Companies
+            </h2>
+
+            <br>
+
+
+            <!-- COMPANY 1 -->
+
+            <div class="admin-company-card">
+
+                <h3>
+                    ABC Technologies
+                </h3>
+
+                <p>
+                    💼 Software & Technology
+                </p>
+
+                <p>
+                    📍 Hyderabad
+                </p>
+
+                <p>
+                    Open Positions: 5
+                </p>
+
+                <button
+                    onclick="viewCompany('ABC Technologies')">
+
+                    View Company
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- COMPANY 2 -->
+
+            <div class="admin-company-card">
+
+                <h3>
+                    TechNova Solutions
+                </h3>
+
+                <p>
+                    💼 Information Technology
+                </p>
+
+                <p>
+                    📍 Bangalore
+                </p>
+
+                <p>
+                    Open Positions: 3
+                </p>
+
+                <button
+                    onclick="viewCompany('TechNova Solutions')">
+
+                    View Company
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- COMPANY 3 -->
+
+            <div class="admin-company-card">
+
+                <h3>
+                    Innovate Systems
+                </h3>
+
+                <p>
+                    💼 Software Development
+                </p>
+
+                <p>
+                    📍 Chennai
+                </p>
+
+                <p>
+                    Open Positions: 4
+                </p>
+
+                <button
+                    onclick="viewCompany('Innovate Systems')">
+
+                    View Company
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK -->
+
+            <button
+                onclick="goBack()"
+                style="
+                    padding:12px 22px;
+                    border:none;
+                    border-radius:10px;
+                    cursor:pointer;
+                ">
+
+                ← Back to Admin Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function viewCompany(name) {
+
+            alert(
+                "You selected company: " + name
+            );
+
+        }
+
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/admin-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

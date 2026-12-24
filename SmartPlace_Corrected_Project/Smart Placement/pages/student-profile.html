@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Profile | SmartPlace</title>
+
+    <link rel="stylesheet" href="../css/student-profile.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="page-container">
+
+        <!-- Top Navigation -->
+        <header class="topbar">
+            <a class="brand" href="../dashboards/student-dashboard.html">
+                <span class="brand-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </span>
+                <span>Smart<span class="brand-highlight">Place</span></span>
+            </a>
+
+            <a class="back-button" href="../dashboards/student-dashboard.html">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Dashboard
+            </a>
+        </header>
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+            <div>
+                <p class="eyebrow">STUDENT PORTAL</p>
+                <h1>My Profile</h1>
+                <p class="subtitle">
+                    Build your profile and get ready for your dream placement.
+                </p>
+            </div>
+<button
+    class="edit-button"
+    id="editProfileBtn"
+    onclick="enableEditProfile()">
+    <i class="fa-solid fa-pen"></i>
+    Edit Profile
+</button>
+        </section>
+
+        <!-- Profile Overview -->
+        <section class="profile-overview">
+
+            <div class="profile-identity">
+                <div class="avatar">S</div>
+
+                <div>
+                    <h2>Student Name</h2>
+                    <p class="student-email">
+                        <i class="fa-regular fa-envelope"></i>
+                        student@example.com
+                    </p>
+
+                    <span class="profile-badge">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        Student
+                    </span>
+                </div>
+            </div>
+
+            <div class="completion">
+                <div class="completion-heading">
+                    <span>Profile Completion</span>
+                    <strong id="completionPercentage">65%</strong>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="profileProgressBar"></div>
+                </div>
+
+                <p>Complete your profile to improve your placement readiness.</p>
+            </div>
+
+        </section>
+
+        <!-- Personal Information -->
+        <section class="profile-section">
+            <div class="section-heading">
+                <div class="section-icon purple">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div>
+                    <h2>Personal Information</h2>
+                    <p>Your basic contact details</p>
+                </div>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span>Full Name</span>
+                    <strong>Student Name</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Email Address</span>
+                    <strong>student@example.com</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Phone Number</span>
+                    <strong>Not added</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Location</span>
+                    <strong>Not added</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Information -->
+        <section class="profile-section">
+            <div class="section-heading">
+                <div class="section-icon blue">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <div>
+                    <h2>Academic Information</h2>
+                    <p>Your education and academic performance</p>
+                </div>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span>College Name</span>
+                    <strong>Not added</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Degree</span>
+                    <strong>B.Tech</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Department</span>
+                    <strong>Computer Science Engineering</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Current Year</span>
+                    <strong>2nd Year</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>CGPA</span>
+                    <strong>Not added</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Active Backlogs</span>
+                    <strong>Not added</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="profile-section">
+            <div class="section-heading">
+                <div class="section-icon green">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <div>
+                    <h2>Technical Skills</h2>
+                    <p>Technologies you know or are learning</p>
+                </div>
+            </div>
+
+            <div class="empty-content">
+                <i class="fa-solid fa-laptop-code"></i>
+                <p>No skills added yet.</p>
+                <span>Your skills will appear here.</span>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="profile-section">
+            <div class="section-heading">
+                <div class="section-icon orange">
+                    <i class="fa-solid fa-certificate"></i>
+                </div>
+                <div>
+                    <h2>Certifications</h2>
+                    <p>Courses and certificates you have completed</p>
+                </div>
+            </div>
+
+            <div class="upload-area">
+    <label for="certificationFiles" class="upload-button">
+        <i class="fa-solid fa-file-pdf"></i>
+        Choose Certification PDFs
+    </label>
+
+    <input
+        type="file"
+        id="certificationFiles"
+        accept=".pdf,application/pdf"
+        multiple
+    >
+
+    <p id="certificationFileNames" class="file-message">
+        No certificates selected yet.
+    </p>
+</div>
+        </section>
+
+        <!-- Projects and Internships -->
+        <div class="two-column">
+
+            <section class="profile-section">
+                <div class="section-heading">
+                    <div class="section-icon pink">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </div>
+                    <div>
+                        <h2>Projects</h2>
+                        <p>Your practical experience</p>
+                    </div>
+                </div>
+
+                <div class="empty-content">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <p>No projects added yet.</p>
+                </div>
+            </section>
+
+            <section class="profile-section">
+                <div class="section-heading">
+                    <div class="section-icon teal">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <div>
+                        <h2>Internships</h2>
+                        <p>Your industry experience</p>
+                    </div>
+                </div>
+
+                <div class="empty-content">
+                    <i class="fa-solid fa-building"></i>
+                    <p>No internships added yet.</p>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Resume -->
+        <section class="profile-section resume-section">
+            <div class="section-heading">
+                <div class="section-icon red">
+                    <i class="fa-solid fa-file-pdf"></i>
+                </div>
+                <div>
+                    <h2>My Resume</h2>
+                    <p>Keep your resume ready for placement opportunities</p>
+                </div>
+            </div>
+
+           <div class="upload-area">
+    <label for="resumeFile" class="upload-button">
+        <i class="fa-solid fa-cloud-arrow-up"></i>
+        Choose Resume PDF
+    </label>
+
+    <input
+        type="file"
+        id="resumeFile"
+        accept=".pdf,application/pdf"
+    >
+
+    <p id="resumeFileName" class="file-message">
+        No resume selected yet.
+    </p>
+</div>
+        </section>
+
+        <footer>
+            <p>© 2026 SmartPlace · Your journey to a successful career.</p>
+        </footer>
+
+    </div>
+
+    <script>
+"use strict";
+
+const STORAGE_KEY = "smartplaceStudentProfile";
+
+const defaultProfile = {
+    "Full Name": "Student Name",
+    "Email Address": "student@example.com",
+    "Phone Number": "Not added",
+    "Location": "Not added",
+    "College Name": "Not added",
+    "Degree": "B.Tech",
+    "Department": "Computer Science Engineering",
+    "Current Year": "2nd Year",
+    "CGPA": "Not added",
+    "Active Backlogs": "Not added",
+    "Technical Skills": "",
+    "Certifications": "",
+    "Projects": "",
+    "Internships": "",
+    "Resume PDF": "",
+    "Certification PDFs": ""
+};
+
+let editMode = false;
+
+function getProfile() {
+    try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        return saved ? { ...defaultProfile, ...JSON.parse(saved) } : { ...defaultProfile };
+    } catch (error) {
+        console.error("Unable to read saved profile:", error);
+        return { ...defaultProfile };
+    }
+}
+
+function hasValue(value) {
+    if (value === null || value === undefined) return false;
+    const text = String(value).trim().toLowerCase();
+    return text !== "" && text !== "not added" &&
+        text !== "student name" && text !== "student@example.com";
+}
+
+function updateProfileCompletion(profile) {
+    const fields = [
+        profile["Full Name"], profile["Email Address"], profile["Phone Number"],
+        profile["Location"], profile["College Name"], profile["Degree"],
+        profile["Department"], profile["Current Year"], profile["CGPA"],
+        profile["Active Backlogs"], profile["Technical Skills"],
+        profile["Certifications"] || profile["Certification PDFs"],
+        profile["Projects"], profile["Internships"], profile["Resume PDF"]
+    ];
+    const completed = fields.filter(hasValue).length;
+    const percentage = Math.round(completed / fields.length * 100);
+
+    const percentageElement = document.getElementById("completionPercentage");
+    const progressBar = document.getElementById("profileProgressBar");
+    if (percentageElement) percentageElement.textContent = percentage + "%";
+    if (progressBar) {
+        progressBar.style.width = percentage + "%";
+        progressBar.setAttribute("role", "progressbar");
+        progressBar.setAttribute("aria-valuemin", "0");
+        progressBar.setAttribute("aria-valuemax", "100");
+        progressBar.setAttribute("aria-valuenow", String(percentage));
+    }
+}
+
+function updateOverview(profile) {
+    const name = document.querySelector(".profile-identity h2");
+    const email = document.querySelector(".student-email");
+    const avatar = document.querySelector(".avatar");
+
+    if (name) name.textContent = profile["Full Name"] || "Student Name";
+    if (email) {
+        email.replaceChildren();
+        const icon = document.createElement("i");
+        icon.className = "fa-regular fa-envelope";
+        email.append(icon, document.createTextNode(" " + (profile["Email Address"] || "")));
+    }
+    if (avatar) {
+        const initials = (profile["Full Name"] || "S").trim()
+            .split(/\s+/).slice(0, 2)
+            .map(word => word.charAt(0).toUpperCase()).join("");
+        avatar.textContent = initials || "S";
+    }
+}
+
+function displayProfile() {
+    const profile = getProfile();
+
+    document.querySelectorAll(".detail-item").forEach(item => {
+        const labelElement = item.querySelector("span");
+        const valueElement = item.querySelector("strong");
+        if (!labelElement || !valueElement) return;
+        const label = labelElement.textContent.trim();
+        if (Object.prototype.hasOwnProperty.call(profile, label)) {
+            valueElement.textContent = profile[label] || "Not added";
+        }
+    });
+
+    // Show saved text for Skills, Projects and Internships.
+    document.querySelectorAll(".empty-content").forEach(section => {
+        const heading = section.closest(".profile-section")
+            ?.querySelector(".section-heading h2")?.textContent.trim();
+        if (!heading) return;
+        const paragraph = section.querySelector("p");
+        const note = section.querySelector("span");
+        const value = profile[heading] || "";
+        if (paragraph) paragraph.textContent = value || (
+            heading === "Technical Skills" ? "No skills added yet." :
+            heading === "Projects" ? "No projects added yet." :
+            "No internships added yet."
+        );
+        if (note) note.hidden = Boolean(value);
+    });
+
+    const resumeMessage = document.getElementById("resumeFileName");
+    if (resumeMessage) resumeMessage.textContent = profile["Resume PDF"]
+        ? "Saved resume: " + profile["Resume PDF"] : "No resume selected yet.";
+
+    const certificateMessage = document.getElementById("certificationFileNames");
+    if (certificateMessage) certificateMessage.textContent = profile["Certification PDFs"]
+        ? "Saved certificates: " + profile["Certification PDFs"]
+        : "No certificates selected yet.";
+
+    updateOverview(profile);
+    updateProfileCompletion(profile);
+}
+
+function createTextarea(label, value) {
+    const textarea = document.createElement("textarea");
+    textarea.className = "profile-textarea";
+    textarea.dataset.label = label;
+    textarea.placeholder = "Enter your " + label.toLowerCase();
+    textarea.value = value || "";
+    return textarea;
+}
+
+function enableEditProfile() {
+    if (editMode) {
+        saveProfile();
+        return;
+    }
+    editMode = true;
+    const profile = getProfile();
+
+    document.querySelectorAll(".detail-item").forEach(item => {
+        const label = item.querySelector("span")?.textContent.trim();
+        const strong = item.querySelector("strong");
+        if (!label || !strong) return;
+
+        const input = document.createElement("input");
+        input.className = "profile-input";
+        input.dataset.label = label;
+        input.value = strong.textContent.trim();
+
+        if (label === "Email Address") input.type = "email";
+        else if (label === "CGPA") {
+            input.type = "number"; input.min = "0"; input.max = "10"; input.step = "0.01";
+        } else if (label === "Active Backlogs") {
+            input.type = "number"; input.min = "0"; input.step = "1";
+        } else if (label === "Phone Number") {
+            input.type = "tel"; input.inputMode = "numeric"; input.maxLength = 10;
+            input.placeholder = "Enter 10-digit phone number";
+        } else input.type = "text";
+
+        strong.replaceWith(input);
+    });
+
+    // Turn the Skills, Projects and Internships cards into text boxes.
+    document.querySelectorAll(".empty-content").forEach(section => {
+        const heading = section.closest(".profile-section")
+            ?.querySelector(".section-heading h2")?.textContent.trim();
+        if (!heading) return;
+        const paragraph = section.querySelector("p");
+        const note = section.querySelector("span");
+        if (paragraph) paragraph.hidden = true;
+        if (note) note.hidden = true;
+        section.appendChild(createTextarea(heading, profile[heading]));
+    });
+
+    // Certification text can be entered as well as attaching PDF filenames.
+    const certificationArea = document.querySelector("#certificationFiles")?.closest(".upload-area");
+    if (certificationArea) {
+        certificationArea.appendChild(createTextarea("Certifications", profile["Certifications"]));
+    }
+
+    const button = document.getElementById("editProfileBtn");
+    button.innerHTML = '<i class="fa-solid fa-floppy-disk"></i> Save Changes';
+
+    const cancel = document.createElement("button");
+    cancel.type = "button";
+    cancel.id = "cancelEditBtn";
+    cancel.className = "cancel-button";
+    cancel.textContent = "Cancel";
+    cancel.addEventListener("click", () => window.location.reload());
+    button.after(cancel);
+}
+
+function saveProfile() {
+    const profile = getProfile();
+    const inputs = document.querySelectorAll(".profile-input");
+
+    const valueFor = label => {
+        const field = document.querySelector('.profile-input[data-label="' + label + '"]');
+        if (!field) return "";
+        const value = field.value.trim();
+        return ["Not added", "Student Name", "student@example.com"].includes(value) ? "" : value;
+    };
+
+    const name = valueFor("Full Name");
+    const email = valueFor("Email Address");
+    const phoneDigits = valueFor("Phone Number").replace(/\D/g, "");
+
+    if (!name) { alert("Please enter your full name."); return; }
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        alert("Please enter a valid email address."); return;
+    }
+    if (phoneDigits.length !== 10) {
+        alert("Please enter a valid 10-digit phone number."); return;
+    }
+
+    const cgpa = valueFor("CGPA");
+    if (cgpa !== "" && (!Number.isFinite(Number(cgpa)) || Number(cgpa) < 0 || Number(cgpa) > 10)) {
+        alert("CGPA must be between 0 and 10."); return;
+    }
+    const backlogs = valueFor("Active Backlogs");
+    if (backlogs !== "" && (!Number.isInteger(Number(backlogs)) || Number(backlogs) < 0)) {
+        alert("Active backlogs must be a whole number of 0 or more."); return;
+    }
+
+    inputs.forEach(input => {
+        const label = input.dataset.label;
+        profile[label] = label === "Phone Number"
+            ? phoneDigits : (input.value.trim() || "Not added");
+    });
+
+    document.querySelectorAll(".profile-textarea").forEach(textarea => {
+        profile[textarea.dataset.label] = textarea.value.trim();
+    });
+
+    const resumeInput = document.getElementById("resumeFile");
+    if (resumeInput?.files?.length) {
+        const file = resumeInput.files[0];
+        if (!file.name.toLowerCase().endsWith(".pdf")) {
+            alert("Please choose a PDF file for your resume."); return;
+        }
+        profile["Resume PDF"] = file.name;
+    }
+
+    const certificateInput = document.getElementById("certificationFiles");
+    if (certificateInput?.files?.length) {
+        const files = Array.from(certificateInput.files);
+        if (files.some(file => !file.name.toLowerCase().endsWith(".pdf"))) {
+            alert("Please choose PDF files for your certifications."); return;
+        }
+        profile["Certification PDFs"] = files.map(file => file.name).join(", ");
+    }
+
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(profile));
+        alert("Profile saved successfully!");
+        window.location.reload();
+    } catch (error) {
+        console.error("Unable to save profile:", error);
+        alert("Unable to save your profile in this browser. Please try again.");
+    }
+}
+
+function setupFileInput(inputId, messageId, emptyMessage) {
+    const input = document.getElementById(inputId);
+    const message = document.getElementById(messageId);
+    if (!input || !message) return;
+
+    input.addEventListener("change", () => {
+        const files = Array.from(input.files || []);
+        if (files.some(file => !file.name.toLowerCase().endsWith(".pdf"))) {
+            alert("Only PDF files are allowed.");
+            input.value = "";
+            message.textContent = emptyMessage;
+            return;
+        }
+        message.textContent = files.length
+            ? files.map(file => file.name).join(", ") : emptyMessage;
+    });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    displayProfile();
+    setupFileInput("resumeFile", "resumeFileName", "No resume selected yet.");
+    setupFileInput("certificationFiles", "certificationFileNames", "No certificates selected yet.");
+});
+</script>
+</body>
+</html>

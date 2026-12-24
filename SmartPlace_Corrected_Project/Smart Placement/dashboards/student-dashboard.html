@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Student Dashboard</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+
+<body>
+
+    <!-- Background -->
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="dashboard-brand">
+
+            <div class="brand-logo">
+                🎓
+            </div>
+
+            <div>
+                <h2>Smart<span>Place</span></h2>
+                <p>Student Portal</p>
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-navigation">
+
+            <button class="nav-item active">
+
+                <span>⌂</span>
+
+                Dashboard
+
+            </button>
+
+
+            <button class="nav-item"
+        onclick="openStudentProfile()">
+
+    <span>👤</span>
+
+    My profile
+
+</button>
+
+
+            <button class="nav-item"
+        onclick="openOpportunities()">
+
+    <span>💼</span>
+
+    Opportunities
+
+</button>
+
+
+            <button class="nav-item"
+        onclick="openApplications()">
+
+    <span>📋</span>
+
+    Applications
+
+</button>
+
+
+            <button class="nav-item"
+        onclick="openNotifications()">
+
+    <span>🔔</span>
+
+    Notifications
+
+</button>
+
+
+           <button class="nav-item"
+        onclick="openRecommendations()">
+
+    <span>✨</span>
+
+    Recommendations
+
+</button>
+
+        </nav>
+
+
+        <button class="logout-button"
+                onclick="logout()">
+
+            <span>↪</span>
+
+            Logout
+
+        </button>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <!-- Top Bar -->
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    STUDENT PORTAL
+                </p>
+
+                <h1>
+                    Welcome back, Student! 👋
+                </h1>
+
+                <p class="header-description">
+                    Here's your placement journey at a glance.
+                </p>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <button class="notification-button">
+
+                    🔔
+
+                    <span>3</span>
+
+                </button>
+
+
+                <div class="student-avatar">
+                    S
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- Stats -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon purple">
+                    💼
+                </div>
+
+                <div>
+
+                    <p>
+                        Matching Opportunities
+                    </p>
+
+                    <h2>
+                        12
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon cyan">
+                    📄
+                </div>
+
+                <div>
+
+                    <p>
+                        Applications
+                    </p>
+
+                    <h2>
+                        5
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon pink">
+                    ⭐
+                </div>
+
+                <div>
+
+                    <p>
+                        Skill Match
+                    </p>
+
+                    <h2>
+                        82%
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon green">
+                    🎯
+                </div>
+
+                <div>
+
+                    <p>
+                        Profile Completion
+                    </p>
+
+                    <h2>
+                        76%
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Main Grid -->
+        <section class="dashboard-grid">
+
+
+            <!-- Recommended Opportunities -->
+            <div class="dashboard-card opportunities-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            FOR YOU
+                        </span>
+
+                        <h2>
+                            Recommended Opportunities
+                        </h2>
+
+                    </div>
+
+                    <button class="view-all" type="button" onclick="openOpportunities()">
+                        View all →
+                    </button>
+
+                </div>
+
+
+                <div class="opportunity">
+
+                    <div class="company-logo">
+                        T
+                    </div>
+
+                    <div class="opportunity-info">
+
+                        <h3>
+                            Software Developer
+                        </h3>
+
+                        <p>
+                            TechNova Solutions
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                Java
+                            </span>
+
+                            <span>
+                                SQL
+                            </span>
+
+                            <span>
+                                DSA
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="match-score">
+
+                        <strong>
+                            92%
+                        </strong>
+
+                        <span>
+                            Skill Match
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="opportunity">
+
+                    <div class="company-logo blue">
+                        I
+                    </div>
+
+                    <div class="opportunity-info">
+
+                        <h3>
+                            Graduate Engineer
+                        </h3>
+
+                        <p>
+                            InnovateX Technologies
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                JavaScript
+                            </span>
+
+                            <span>
+                                HTML
+                            </span>
+
+                            <span>
+                                CSS
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="match-score">
+
+                        <strong>
+                            86%
+                        </strong>
+
+                        <span>
+                            Skill Match
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="opportunity">
+
+                    <div class="company-logo orange">
+                        C
+                    </div>
+
+                    <div class="opportunity-info">
+
+                        <h3>
+                            Junior Software Engineer
+                        </h3>
+
+                        <p>
+                            CloudCore Systems
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                C
+                            </span>
+
+                            <span>
+                                Python
+                            </span>
+
+                            <span>
+                                DBMS
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="match-score">
+
+                        <strong>
+                            79%
+                        </strong>
+
+                        <span>
+                            Skill Match
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Notifications -->
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            UPDATES
+                        </span>
+
+                        <h2>
+                            Notifications
+                        </h2>
+
+                    </div>
+
+                    <span class="notification-badge">
+                        3 New
+                    </span>
+
+                </div>
+
+
+                <div class="notification-item">
+
+                    <div class="notification-icon">
+                        📢
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            New placement drive
+                        </h3>
+
+                        <p>
+                            A new opportunity matches your profile.
+                        </p>
+
+                        <small>
+                            10 minutes ago
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notification-item">
+
+                    <div class="notification-icon">
+                        ✅
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Application update
+                        </h3>
+
+                        <p>
+                            Your application is under review.
+                        </p>
+
+                        <small>
+                            2 hours ago
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notification-item">
+
+                    <div class="notification-icon">
+                        💡
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Improve your profile
+                        </h3>
+
+                        <p>
+                            Add certifications to improve your match.
+                        </p>
+
+                        <small>
+                            Yesterday
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- Profile Completion -->
+        <section class="dashboard-card profile-progress">
+
+            <div>
+
+                <span class="section-label">
+                    YOUR PROFILE
+                </span>
+
+                <h2>
+                    Complete your profile
+                </h2>
+
+                <p>
+                    A complete profile helps us find better
+                    opportunities for you.
+                </p>
+
+            </div>
+
+
+            <div class="progress-area">
+
+                <div class="progress-circle">
+
+                    <strong>
+                        76%
+                    </strong>
+
+                </div>
+
+
+                <button class="primary-button">
+                    Complete Profile →
+                </button>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <script>
+
+        function logout() {
+
+            window.location.href =
+                "../index.html";
+
+        }
+
+    </script>
+<script>
+
+    function openStudentProfile() {
+
+        window.location.href =
+            "../pages/student-profile.html";
+
+    }
+
+</script>
+<script>
+function openOpportunities() {
+
+    window.location.href =
+         "../pages/student-jobs.html";
+
+}
+</script>
+<script>
+    function openApplications() {
+
+    window.location.href =
+        "../pages/student-applications.html";
+
+}
+</script>
+<script>
+    function openNotifications() {
+
+    window.location.href =
+        "../pages/student-notifications.html";
+
+}
+</script>
+<script>
+    function openRecommendations() {
+
+    window.location.href =
+        "../pages/student-recommendations.html";
+
+}
+</script>
+</body>
+
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Applications</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    ADMIN PORTAL
+                </p>
+
+                <h1>
+                    Applications 📋
+                </h1>
+
+                <p class="header-description">
+                    Monitor student applications for placement opportunities.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- APPLICATIONS -->
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                APPLICATION MANAGEMENT
+            </span>
+
+            <h2>
+                Student Applications
+            </h2>
+
+            <br>
+
+
+            <!-- APPLICATION 1 -->
+
+            <div class="admin-application-card">
+
+                <h3>
+                    Rahul Kumar
+                </h3>
+
+                <p>
+                    💼 Software Developer
+                </p>
+
+                <p>
+                    🏢 ABC Technologies
+                </p>
+
+                <p>
+                    🎓 CGPA: 8.7
+                </p>
+
+                <p>
+                    📅 Applied: 04 October 2026
+                </p>
+
+                <span class="admin-application-status submitted">
+                    Submitted
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewApplication('Rahul Kumar')">
+
+                    View Application
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- APPLICATION 2 -->
+
+            <div class="admin-application-card">
+
+                <h3>
+                    Priya Sharma
+                </h3>
+
+                <p>
+                    💼 Java Developer
+                </p>
+
+                <p>
+                    🏢 TechNova Solutions
+                </p>
+
+                <p>
+                    🎓 CGPA: 9.1
+                </p>
+
+                <p>
+                    📅 Applied: 02 October 2026
+                </p>
+
+                <span class="admin-application-status shortlisted">
+                    Shortlisted
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewApplication('Priya Sharma')">
+
+                    View Application
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- APPLICATION 3 -->
+
+            <div class="admin-application-card">
+
+                <h3>
+                    Arjun Reddy
+                </h3>
+
+                <p>
+                    💼 Web Developer
+                </p>
+
+                <p>
+                    🏢 Innovate Systems
+                </p>
+
+                <p>
+                    🎓 CGPA: 8.4
+                </p>
+
+                <p>
+                    📅 Applied: 01 October 2026
+                </p>
+
+                <span class="admin-application-status under-review">
+                    Under Review
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewApplication('Arjun Reddy')">
+
+                    View Application
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK BUTTON -->
+
+            <button
+                onclick="goBack()"
+                style="
+                    padding:12px 22px;
+                    border:none;
+                    border-radius:10px;
+                    cursor:pointer;
+                ">
+
+                ← Back to Admin Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function viewApplication(name) {
+
+            alert(
+                "You selected application of: " + name
+            );
+
+        }
+
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/admin-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

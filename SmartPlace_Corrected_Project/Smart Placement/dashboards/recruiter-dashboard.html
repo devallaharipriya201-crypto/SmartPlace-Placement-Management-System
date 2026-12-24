@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Recruiter Dashboard</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <aside class="sidebar">
+
+        <div class="dashboard-brand">
+
+            <div class="brand-logo">
+                🎓
+            </div>
+
+            <div>
+
+                <h2>
+                    Smart<span>Place</span>
+                </h2>
+
+                <p>
+                    Recruiter Portal
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-navigation">
+
+            <button class="nav-item active">
+                <span>⌂</span>
+                Dashboard
+            </button>
+
+           <button class="nav-item"
+        onclick="openRecruiterCompanyProfile()">
+
+    <span>🏢</span>
+
+    Company Profile
+
+</button>
+
+            <button class="nav-item"
+        onclick="openRecruiterJobOpenings()">
+
+    <span>💼</span>
+
+    Job Openings
+
+</button>
+
+            <button class="nav-item"
+        onclick="openRecruiterCandidates()">
+
+    <span>👥</span>
+
+    Candidates
+
+</button>
+
+            <button class="nav-item"
+        onclick="openRecruiterShortlist()">
+
+    <span>⭐</span>
+
+    Shortlist / Reject
+
+</button>
+
+           <button class="nav-item"
+        onclick="openRecruiterApplications()">
+
+    <span>📋</span>
+
+    Applications
+
+</button>
+
+            <button class="nav-item"
+        onclick="openRecruiterNotifications()">
+
+    <span>🔔</span>
+
+    Notifications
+
+</button>
+
+        </nav>
+
+
+        <button class="logout-button"
+                onclick="logout()">
+
+            <span>↪</span>
+
+            Logout
+
+        </button>
+
+    </aside>
+
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    RECRUITER PORTAL
+                </p>
+
+                <h1>
+                    Welcome, Recruiter! 👋
+                </h1>
+
+                <p class="header-description">
+                    Discover students who match your requirements.
+                </p>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <button class="notification-button">
+                    🔔
+                    <span>4</span>
+                </button>
+
+                <div class="student-avatar">
+                    R
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon purple">
+                    💼
+                </div>
+
+                <div>
+
+                    <p>
+                        Active Job Posts
+                    </p>
+
+                    <h2>
+                        6
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon cyan">
+                    👨‍🎓
+                </div>
+
+                <div>
+
+                    <p>
+                        Matching Candidates
+                    </p>
+
+                    <h2>
+                        184
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon pink">
+                    ⭐
+                </div>
+
+                <div>
+
+                    <p>
+                        Shortlisted
+                    </p>
+
+                    <h2>
+                        42
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon green">
+                    🎯
+                </div>
+
+                <div>
+
+                    <p>
+                        Selected
+                    </p>
+
+                    <h2>
+                        12
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="dashboard-grid">
+
+            <div class="dashboard-card opportunities-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            TALENT DISCOVERY
+                        </span>
+
+                        <h2>
+                            Top Matching Candidates
+                        </h2>
+
+                    </div>
+
+                    <button class="view-all">
+                        View all →
+                    </button>
+
+                </div>
+
+
+                <div class="opportunity">
+
+                    <div class="company-logo">
+                        A
+                    </div>
+
+                    <div class="opportunity-info">
+
+                        <h3>
+                            Student Candidate A
+                        </h3>
+
+                        <p>
+                            Java • DSA • MySQL • Spring
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                Java
+                            </span>
+
+                            <span>
+                                DSA
+                            </span>
+
+                            <span>
+                                SQL
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="match-score">
+
+                        <strong>
+                            94%
+                        </strong>
+
+                        <span>
+                            Match
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="opportunity">
+
+                    <div class="company-logo blue">
+                        B
+                    </div>
+
+                    <div class="opportunity-info">
+
+                        <h3>
+                            Student Candidate B
+                        </h3>
+
+                        <p>
+                            JavaScript • React • Node.js
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                React
+                            </span>
+
+                            <span>
+                                JavaScript
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="match-score">
+
+                        <strong>
+                            89%
+                        </strong>
+
+                        <span>
+                            Match
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="opportunity">
+
+                    <div class="company-logo orange">
+                        C
+                    </div>
+
+                    <div class="opportunity-info">
+
+                        <h3>
+                            Student Candidate C
+                        </h3>
+
+                        <p>
+                            Python • SQL • Data Structures
+                        </p>
+
+                        <div class="tags">
+
+                            <span>
+                                Python
+                            </span>
+
+                            <span>
+                                SQL
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="match-score">
+
+                        <strong>
+                            84%
+                        </strong>
+
+                        <span>
+                            Match
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            QUICK ACTION
+                        </span>
+
+                        <h2>
+                            Recruitment Activity
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notification-item">
+
+                    <div class="notification-icon">
+                        📩
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            New Applications
+                        </h3>
+
+                        <p>
+                            Candidates applied to your jobs.
+                        </p>
+
+                        <small>
+                            28 new applications
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notification-item">
+
+                    <div class="notification-icon">
+                        ⭐
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Strong Matches
+                        </h3>
+
+                        <p>
+                            Students matching your requirements.
+                        </p>
+
+                        <small>
+                            18 candidates above 80%
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notification-item">
+
+                    <div class="notification-icon">
+                        📅
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Interview Schedule
+                        </h3>
+
+                        <p>
+                            Upcoming candidate interviews.
+                        </p>
+
+                        <small>
+                            7 interviews scheduled
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <script>
+
+        function logout() {
+
+            window.location.href =
+                "../index.html";
+
+        }
+
+    </script>
+<script>
+    function openRecruiterCompanyProfile() {
+
+    window.location.href =
+        "../pages/recruiter-company-profile.html";
+
+}
+</script>
+<script>
+    function openRecruiterJobOpenings() {
+
+    window.location.href =
+        "../pages/recruiter-job-openings.html";
+
+}
+</script>
+<script>
+    function openRecruiterApplications() {
+
+    window.location.href =
+        "../pages/recruiter-applications.html";
+
+}
+</script>
+<script>
+    function openRecruiterCandidates() {
+
+    window.location.href =
+        "../pages/recruiter-candidates.html";
+
+}
+</script>
+<script>
+    function openRecruiterNotifications() {
+
+    window.location.href =
+        "../pages/recruiter-notifications.html";
+
+}
+</script>
+<script>
+    function openRecruiterShortlist() {
+
+    window.location.href =
+        "../pages/recruiter-shortlist.html";
+
+}
+</script>
+</body>
+
+</html>

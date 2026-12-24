@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Recruiter Applications</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    RECRUITER PORTAL
+                </p>
+
+                <h1>
+                    Applications 📋
+                </h1>
+
+                <p class="header-description">
+                    Review applications received for your job openings.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- APPLICATIONS -->
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                APPLICATION MANAGEMENT
+            </span>
+
+            <h2>
+                Received Applications
+            </h2>
+
+            <br>
+
+
+            <!-- APPLICATION 1 -->
+
+            <div class="recruiter-application-card">
+
+                <h3>
+                    Rahul Kumar
+                </h3>
+
+                <p>
+                    💼 Applied for:
+                    Java Developer
+                </p>
+
+                <p>
+                    🎓 CGPA: 8.7
+                </p>
+
+                <p>
+                    🛠 Skills:
+                    Java, SQL, DSA
+                </p>
+
+                <p>
+                    📅 Applied:
+                    04 October 2026
+                </p>
+
+                <span class="recruiter-application-status pending">
+                    Pending Review
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewApplication('Rahul Kumar')">
+
+                    View Application
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- APPLICATION 2 -->
+
+            <div class="recruiter-application-card">
+
+                <h3>
+                    Priya Sharma
+                </h3>
+
+                <p>
+                    💼 Applied for:
+                    Software Developer
+                </p>
+
+                <p>
+                    🎓 CGPA: 9.1
+                </p>
+
+                <p>
+                    🛠 Skills:
+                    Java, C++, DSA
+                </p>
+
+                <p>
+                    📅 Applied:
+                    03 October 2026
+                </p>
+
+                <span class="recruiter-application-status shortlisted">
+                    Shortlisted
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewApplication('Priya Sharma')">
+
+                    View Application
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- APPLICATION 3 -->
+
+            <div class="recruiter-application-card">
+
+                <h3>
+                    Arjun Reddy
+                </h3>
+
+                <p>
+                    💼 Applied for:
+                    Frontend Developer
+                </p>
+
+                <p>
+                    🎓 CGPA: 8.4
+                </p>
+
+                <p>
+                    🛠 Skills:
+                    HTML, CSS, JavaScript
+                </p>
+
+                <p>
+                    📅 Applied:
+                    02 October 2026
+                </p>
+
+                <span class="recruiter-application-status pending">
+                    Pending Review
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewApplication('Arjun Reddy')">
+
+                    View Application
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- APPLICATION 4 -->
+
+            <div class="recruiter-application-card">
+
+                <h3>
+                    Sneha Reddy
+                </h3>
+
+                <p>
+                    💼 Applied for:
+                    Java Developer
+                </p>
+
+                <p>
+                    🎓 CGPA: 8.9
+                </p>
+
+                <p>
+                    🛠 Skills:
+                    Java, Spring, MySQL
+                </p>
+
+                <p>
+                    📅 Applied:
+                    01 October 2026
+                </p>
+
+                <span class="recruiter-application-status rejected">
+                    Rejected
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewApplication('Sneha Reddy')">
+
+                    View Application
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK BUTTON -->
+
+            <button
+                onclick="goBack()">
+
+                ← Back to Recruiter Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function viewApplication(name) {
+
+            alert(
+                "You selected application of: " + name
+            );
+
+        }
+
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/recruiter-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

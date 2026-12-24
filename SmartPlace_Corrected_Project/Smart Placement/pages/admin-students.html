@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Students</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    ADMIN PORTAL
+                </p>
+
+                <h1>
+                    Students 👨‍🎓
+                </h1>
+
+                <p class="header-description">
+                    View and manage registered students.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- STUDENTS -->
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                STUDENT MANAGEMENT
+            </span>
+
+            <h2>
+                Registered Students
+            </h2>
+
+            <br>
+
+
+            <!-- STUDENT 1 -->
+
+            <div class="admin-student-card">
+
+                <h3>
+                    Rahul Kumar
+                </h3>
+
+                <p>
+                    B.Tech CSE
+                </p>
+
+                <p>
+                    CGPA: 8.7
+                </p>
+
+                <p>
+                    Skills: Java, C, HTML, CSS
+                </p>
+
+                <button
+                    onclick="viewStudent('Rahul Kumar')">
+
+                    View Student
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- STUDENT 2 -->
+
+            <div class="admin-student-card">
+
+                <h3>
+                    Priya Sharma
+                </h3>
+
+                <p>
+                    B.Tech CSE
+                </p>
+
+                <p>
+                    CGPA: 9.1
+                </p>
+
+                <p>
+                    Skills: Python, Java, SQL
+                </p>
+
+                <button
+                    onclick="viewStudent('Priya Sharma')">
+
+                    View Student
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- STUDENT 3 -->
+
+            <div class="admin-student-card">
+
+                <h3>
+                    Arjun Reddy
+                </h3>
+
+                <p>
+                    B.Tech CSE
+                </p>
+
+                <p>
+                    CGPA: 8.4
+                </p>
+
+                <p>
+                    Skills: C++, DSA, JavaScript
+                </p>
+
+                <button
+                    onclick="viewStudent('Arjun Reddy')">
+
+                    View Student
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK BUTTON -->
+
+            <button
+                onclick="goBack()"
+                style="
+                    padding:12px 22px;
+                    border:none;
+                    border-radius:10px;
+                    cursor:pointer;
+                ">
+
+                ← Back to Admin Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function viewStudent(name) {
+
+            alert(
+                "You selected student: " + name
+            );
+
+        }
+
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/admin-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Notifications</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    STUDENT PORTAL
+                </p>
+
+                <h1>
+                    Notifications 🔔
+                </h1>
+
+                <p class="header-description">
+                    Stay updated with placement activities and application updates.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- NOTIFICATIONS -->
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                RECENT UPDATES
+            </span>
+
+            <h2>
+                Your Notifications
+            </h2>
+
+            <br>
+
+
+            <!-- NOTIFICATION 1 -->
+
+            <div class="notification-card">
+
+                <div class="notification-icon">
+                    📢
+                </div>
+
+                <div class="notification-content">
+
+                    <h3>
+                        New Job Opportunity
+                    </h3>
+
+                    <p>
+                        A new Software Developer position
+                        has been posted by ABC Technologies.
+                    </p>
+
+                    <small>
+                        Today
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- NOTIFICATION 2 -->
+
+            <div class="notification-card">
+
+                <div class="notification-icon">
+                    ✅
+                </div>
+
+                <div class="notification-content">
+
+                    <h3>
+                        Application Update
+                    </h3>
+
+                    <p>
+                        Your application for Java Developer
+                        at TechNova Solutions has been shortlisted.
+                    </p>
+
+                    <small>
+                        2 days ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- NOTIFICATION 3 -->
+
+            <div class="notification-card">
+
+                <div class="notification-icon">
+                    📅
+                </div>
+
+                <div class="notification-content">
+
+                    <h3>
+                        Placement Drive Scheduled
+                    </h3>
+
+                    <p>
+                        The upcoming placement drive will
+                        be conducted next week.
+                    </p>
+
+                    <small>
+                        3 days ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK -->
+
+            <button
+                onclick="goBack()"
+                style="
+                    padding:12px 22px;
+                    border:none;
+                    border-radius:10px;
+                    cursor:pointer;
+                ">
+
+                ← Back to Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/student-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

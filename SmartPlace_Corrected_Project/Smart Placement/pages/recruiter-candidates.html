@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Candidates</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <main class="dashboard-main">
+
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    RECRUITER PORTAL
+                </p>
+
+                <h1>
+                    Candidates 👥
+                </h1>
+
+                <p class="header-description">
+                    View candidates who applied for your company's opportunities.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- CANDIDATES -->
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                CANDIDATE MANAGEMENT
+            </span>
+
+            <h2>
+                Available Candidates
+            </h2>
+
+            <br>
+
+
+            <!-- CANDIDATE 1 -->
+
+            <div class="recruiter-candidate-card">
+
+                <div class="candidate-header">
+
+                    <h3>
+                        Rahul Kumar
+                    </h3>
+
+                    <span class="candidate-status available">
+                        Available
+                    </span>
+
+                </div>
+
+                <p>
+                    🎓 CGPA: 8.7
+                </p>
+
+                <p>
+                    💻 Skills:
+                    Java, SQL, DSA
+                </p>
+
+                <p>
+                    🏆 Certifications:
+                    Java Programming
+                </p>
+
+                <p>
+                    💼 Experience:
+                    1 Internship
+                </p>
+
+                <p>
+                    📄 Resume:
+                    Available
+                </p>
+
+                <button
+                    onclick="viewCandidate('Rahul Kumar')">
+
+                    View Profile
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- CANDIDATE 2 -->
+
+            <div class="recruiter-candidate-card">
+
+                <div class="candidate-header">
+
+                    <h3>
+                        Priya Sharma
+                    </h3>
+
+                    <span class="candidate-status available">
+                        Available
+                    </span>
+
+                </div>
+
+                <p>
+                    🎓 CGPA: 9.1
+                </p>
+
+                <p>
+                    💻 Skills:
+                    Java, C++, DSA
+                </p>
+
+                <p>
+                    🏆 Certifications:
+                    AWS Cloud Fundamentals
+                </p>
+
+                <p>
+                    💼 Experience:
+                    2 Internships
+                </p>
+
+                <p>
+                    📄 Resume:
+                    Available
+                </p>
+
+                <button
+                    onclick="viewCandidate('Priya Sharma')">
+
+                    View Profile
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- CANDIDATE 3 -->
+
+            <div class="recruiter-candidate-card">
+
+                <div class="candidate-header">
+
+                    <h3>
+                        Arjun Reddy
+                    </h3>
+
+                    <span class="candidate-status available">
+                        Available
+                    </span>
+
+                </div>
+
+                <p>
+                    🎓 CGPA: 8.4
+                </p>
+
+                <p>
+                    💻 Skills:
+                    HTML, CSS, JavaScript
+                </p>
+
+                <p>
+                    🏆 Certifications:
+                    Web Development
+                </p>
+
+                <p>
+                    💼 Experience:
+                    1 Internship
+                </p>
+
+                <p>
+                    📄 Resume:
+                    Available
+                </p>
+
+                <button
+                    onclick="viewCandidate('Arjun Reddy')">
+
+                    View Profile
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- CANDIDATE 4 -->
+
+            <div class="recruiter-candidate-card">
+
+                <div class="candidate-header">
+
+                    <h3>
+                        Sneha Reddy
+                    </h3>
+
+                    <span class="candidate-status shortlisted">
+                        Shortlisted
+                    </span>
+
+                </div>
+
+                <p>
+                    🎓 CGPA: 8.9
+                </p>
+
+                <p>
+                    💻 Skills:
+                    Java, Spring, MySQL
+                </p>
+
+                <p>
+                    🏆 Certifications:
+                    Spring Boot
+                </p>
+
+                <p>
+                    💼 Experience:
+                    2 Internships
+                </p>
+
+                <p>
+                    📄 Resume:
+                    Available
+                </p>
+
+                <button
+                    onclick="viewCandidate('Sneha Reddy')">
+
+                    View Profile
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK BUTTON -->
+
+            <button
+                onclick="goBack()">
+
+                ← Back to Recruiter Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function viewCandidate(name) {
+
+            alert(
+                "You selected candidate: " + name
+            );
+
+        }
+
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/recruiter-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

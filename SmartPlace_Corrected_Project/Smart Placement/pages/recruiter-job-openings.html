@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Job Openings</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    RECRUITER PORTAL
+                </p>
+
+                <h1>
+                    Job Openings 💼
+                </h1>
+
+                <p class="header-description">
+                    View and manage your company's placement openings.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- JOB OPENINGS -->
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                JOB MANAGEMENT
+            </span>
+
+            <h2>
+                Your Job Openings
+            </h2>
+
+            <br>
+
+
+            <!-- JOB 1 -->
+
+            <div class="recruiter-job-card">
+
+                <h3>
+                    Java Developer
+                </h3>
+
+                <p>
+                    📍 Bangalore
+                </p>
+
+                <p>
+                    💰 ₹5–7 LPA
+                </p>
+
+                <p>
+                    🎓 Minimum CGPA: 7.5
+                </p>
+
+                <p>
+                    🛠 Skills: Java, SQL, Spring
+                </p>
+
+                <p>
+                    👥 Applications: 24
+                </p>
+
+                <span class="recruiter-job-status active">
+                    Active
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewJob('Java Developer')">
+
+                    View Job
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- JOB 2 -->
+
+            <div class="recruiter-job-card">
+
+                <h3>
+                    Software Developer
+                </h3>
+
+                <p>
+                    📍 Hyderabad
+                </p>
+
+                <p>
+                    💰 ₹6–8 LPA
+                </p>
+
+                <p>
+                    🎓 Minimum CGPA: 7.0
+                </p>
+
+                <p>
+                    🛠 Skills: Java, C++, DSA
+                </p>
+
+                <p>
+                    👥 Applications: 18
+                </p>
+
+                <span class="recruiter-job-status active">
+                    Active
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewJob('Software Developer')">
+
+                    View Job
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- JOB 3 -->
+
+            <div class="recruiter-job-card">
+
+                <h3>
+                    Frontend Developer
+                </h3>
+
+                <p>
+                    📍 Chennai
+                </p>
+
+                <p>
+                    💰 ₹4–6 LPA
+                </p>
+
+                <p>
+                    🎓 Minimum CGPA: 6.5
+                </p>
+
+                <p>
+                    🛠 Skills: HTML, CSS, JavaScript
+                </p>
+
+                <p>
+                    👥 Applications: 12
+                </p>
+
+                <span class="recruiter-job-status closed">
+                    Closing Soon
+                </span>
+
+                <br>
+
+                <button
+                    onclick="viewJob('Frontend Developer')">
+
+                    View Job
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK BUTTON -->
+
+            <button
+                onclick="goBack()">
+
+                ← Back to Recruiter Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function viewJob(role) {
+
+            alert(
+                "You selected job opening: " + role
+            );
+
+        }
+
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/recruiter-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Placement Drives</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    ADMIN PORTAL
+                </p>
+
+                <h1>
+                    Placement Drives 📅
+                </h1>
+
+                <p class="header-description">
+                    View and manage upcoming campus placement drives.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- PLACEMENT DRIVES -->
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                PLACEMENT DRIVE MANAGEMENT
+            </span>
+
+            <h2>
+                Upcoming Placement Drives
+            </h2>
+
+            <br>
+
+
+            <!-- DRIVE 1 -->
+
+            <div class="placement-drive-card">
+
+                <h3>
+                    ABC Technologies Campus Drive
+                </h3>
+
+                <p>
+                    🏢 ABC Technologies
+                </p>
+
+                <p>
+                    📅 15 October 2026
+                </p>
+
+                <p>
+                    🕘 10:00 AM
+                </p>
+
+                <p>
+                    📍 College Campus
+                </p>
+
+                <p>
+                    💼 Software Developer
+                </p>
+
+                <button
+                    onclick="viewDrive('ABC Technologies Campus Drive')">
+
+                    View Drive
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- DRIVE 2 -->
+
+            <div class="placement-drive-card">
+
+                <h3>
+                    TechNova Campus Drive
+                </h3>
+
+                <p>
+                    🏢 TechNova Solutions
+                </p>
+
+                <p>
+                    📅 22 October 2026
+                </p>
+
+                <p>
+                    🕘 9:30 AM
+                </p>
+
+                <p>
+                    📍 College Auditorium
+                </p>
+
+                <p>
+                    💼 Java Developer
+                </p>
+
+                <button
+                    onclick="viewDrive('TechNova Campus Drive')">
+
+                    View Drive
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- DRIVE 3 -->
+
+            <div class="placement-drive-card">
+
+                <h3>
+                    Innovate Systems Recruitment Drive
+                </h3>
+
+                <p>
+                    🏢 Innovate Systems
+                </p>
+
+                <p>
+                    📅 30 October 2026
+                </p>
+
+                <p>
+                    🕘 11:00 AM
+                </p>
+
+                <p>
+                    📍 Seminar Hall
+                </p>
+
+                <p>
+                    💼 Web Developer
+                </p>
+
+                <button
+                    onclick="viewDrive('Innovate Systems Recruitment Drive')">
+
+                    View Drive
+
+                </button>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK BUTTON -->
+
+            <button
+                onclick="goBack()"
+                style="
+                    padding:12px 22px;
+                    border:none;
+                    border-radius:10px;
+                    cursor:pointer;
+                ">
+
+                ← Back to Admin Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function viewDrive(name) {
+
+            alert(
+                "You selected placement drive: " + name
+            );
+
+        }
+
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/admin-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

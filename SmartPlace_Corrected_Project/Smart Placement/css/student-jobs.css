@@ -1,0 +1,246 @@
+ * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: #0b1020;
+    color: #f3f5ff;
+}
+
+.jobs-page {
+    width: min(1100px, 92%);
+    margin: auto;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 0;
+}
+
+.brand {
+    color: #fff;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.brand i,
+.brand span {
+    color: #a78bfa;
+}
+
+.back-button {
+    color: #ddd6fe;
+    text-decoration: none;
+}
+
+.page-heading {
+    padding: 35px 0 25px;
+}
+
+.eyebrow {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.page-heading h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 12px 0;
+}
+
+.page-heading p,
+.results-heading p {
+    color: #aab2cc;
+}
+
+.search-panel {
+    display: grid;
+    gap: 12px;
+    padding: 24px;
+    border: 1px solid #29314b;
+    border-radius: 16px;
+    background: #121a2d;
+}
+
+.search-panel label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.search-row {
+    display: flex;
+    gap: 10px;
+}
+
+input,
+select {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    color: #fff;
+    background: #0b1020;
+    border: 1px solid #35405f;
+    border-radius: 9px;
+    font: inherit;
+}
+
+button {
+    padding: 13px 18px;
+    border: 0;
+    border-radius: 9px;
+    background: #8b5cf6;
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #7c3aed;
+}
+
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 30px 0 18px;
+}
+
+.results-heading h2 {
+    font-size: 21px;
+}
+
+.job-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.job-card {
+    padding: 22px;
+    border: 1px solid #29314b;
+    border-radius: 14px;
+    background: #121a2d;
+}
+
+.job-card h3 {
+    margin: 0 0 8px;
+}
+
+.company {
+    color: #c4b5fd;
+    font-weight: 600;
+}
+
+.job-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 16px 0;
+}
+
+.job-meta span {
+    padding: 7px 10px;
+    border-radius: 20px;
+    background: #222c45;
+    color: #d6dcf0;
+    font-size: 12px;
+}
+
+.job-card p {
+    color: #c0c8dd;
+    line-height: 1.6;
+}
+
+.job-card button {
+    margin-top: 8px;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    padding: 30px;
+    text-align: center;
+    color: #aab2cc;
+    border: 1px dashed #35405f;
+    border-radius: 14px;
+}
+
+footer {
+    padding: 35px 0;
+    text-align: center;
+    color: #8f99b5;
+    font-size: 12px;
+}
+
+@media (max-width: 650px) {
+    .topbar {
+        align-items: flex-start;
+    }
+
+    .search-row {
+        flex-direction: column;
+    }
+
+    .job-list {
+        grid-template-columns: 1fr;
+    }
+
+    .results-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* Eligibility result styles */
+.eligibility-status {
+    display: inline-block;
+    width: fit-content;
+    margin: 12px 0 4px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+}
+
+.eligibility-eligible {
+    color: #bbf7d0 !important;
+    background: rgba(22, 163, 74, 0.18);
+    border: 1px solid rgba(74, 222, 128, 0.55);
+}
+
+.eligibility-not-eligible {
+    color: #fecaca !important;
+    background: rgba(220, 38, 38, 0.16);
+    border: 1px solid rgba(248, 113, 113, 0.5);
+}
+
+.eligibility-incomplete {
+    color: #fde68a !important;
+    background: rgba(217, 119, 6, 0.16);
+    border: 1px solid rgba(251, 191, 36, 0.5);
+}
+
+.job-card .eligibility-details {
+    margin: 4px 0 12px;
+    padding: 10px 12px;
+    border-left: 3px solid #64748b;
+    border-radius: 5px;
+    background: rgba(148, 163, 184, 0.08);
+    color: #dbe4f5;
+    font-size: 13px;
+}
+
+.job-requirements {
+    font-size: 13px;
+    color: #ddd6fe !important;
+}

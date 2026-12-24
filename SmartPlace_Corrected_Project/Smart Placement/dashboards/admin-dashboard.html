@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Administrative Dashboard</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+
+    <aside class="sidebar">
+
+        <div class="dashboard-brand">
+
+            <div class="brand-logo">
+                🎓
+            </div>
+
+            <div>
+
+                <h2>
+                    Smart<span>Place</span>
+                </h2>
+
+                <p>
+                    Administrative Portal
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-navigation">
+
+            <button class="nav-item active">
+                <span>⌂</span>
+                Dashboard
+            </button>
+
+            <button class="nav-item"
+        onclick="openStudents()">
+
+    <span>👨‍🎓</span>
+
+    Students
+
+</button>
+
+            <button class="nav-item"
+        onclick="openCompanies()">
+
+    <span>🏢</span>
+
+    Companies
+
+</button>
+
+            <button class="nav-item"
+        onclick="openJobOpenings()">
+
+    <span>💼</span>
+
+    Job Openings
+
+</button>
+
+           <button class="nav-item"
+        onclick="openPlacementDrives()">
+
+    <span>📅</span>
+
+    Placement Drives
+
+</button>
+
+            <button class="nav-item"
+        onclick="openAdminApplications()">
+
+    <span>📋</span>
+
+    Applications
+
+</button>
+
+            <button class="nav-item"
+        onclick="openAdminNotifications()">
+
+    <span>🔔</span>
+
+    Notifications
+
+</button>
+        </nav>
+
+
+        <button class="logout-button"
+                onclick="logout()">
+
+            <span>↪</span>
+
+            Logout
+
+        </button>
+
+    </aside>
+
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    ADMINISTRATIVE PORTAL
+                </p>
+
+                <h1>
+                    Placement Management Dashboard
+                </h1>
+
+                <p class="header-description">
+                    Monitor and manage your institution's placement activities.
+                </p>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <button class="notification-button">
+                    🔔
+                    <span>5</span>
+                </button>
+
+                <div class="student-avatar">
+                    A
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon purple">
+                    👨‍🎓
+                </div>
+
+                <div>
+
+                    <p>
+                        Registered Students
+                    </p>
+
+                    <h2>
+                        1,248
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon cyan">
+                    🏢
+                </div>
+
+                <div>
+
+                    <p>
+                        Partner Companies
+                    </p>
+
+                    <h2>
+                        48
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon pink">
+                    💼
+                </div>
+
+                <div>
+
+                    <p>
+                        Active Jobs
+                    </p>
+
+                    <h2>
+                        36
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon green">
+                    🎯
+                </div>
+
+                <div>
+
+                    <p>
+                        Students Placed
+                    </p>
+
+                    <h2>
+                        326
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="dashboard-grid">
+
+            <div class="dashboard-card opportunities-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            MANAGEMENT
+                        </span>
+
+                        <h2>
+                            Recent Placement Activity
+                        </h2>
+
+                    </div>
+
+                    <button class="view-all">
+                        View all →
+                    </button>
+
+                </div>
+
+
+                <div class="opportunity">
+
+                    <div class="company-logo">
+                        N
+                    </div>
+
+                    <div class="opportunity-info">
+
+                        <h3>
+                            New Company Registered
+                        </h3>
+
+                        <p>
+                            NovaTech Solutions joined the platform.
+                        </p>
+
+                        <div class="tags">
+                            <span>
+                                New Company
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="match-score">
+                        <strong>NEW</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="opportunity">
+
+                    <div class="company-logo blue">
+                        D
+                    </div>
+
+                    <div class="opportunity-info">
+
+                        <h3>
+                            Placement Drive Created
+                        </h3>
+
+                        <p>
+                            DataCore campus drive scheduled.
+                        </p>
+
+                        <div class="tags">
+                            <span>
+                                Upcoming
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="match-score">
+                        <strong>24</strong>
+                        <span>Students</span>
+                    </div>
+
+                </div>
+
+
+                <div class="opportunity">
+
+                    <div class="company-logo orange">
+                        S
+                    </div>
+
+                    <div class="opportunity-info">
+
+                        <h3>
+                            Applications Received
+                        </h3>
+
+                        <p>
+                            Software Engineer applications updated.
+                        </p>
+
+                        <div class="tags">
+                            <span>
+                                Review Required
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="match-score">
+                        <strong>82</strong>
+                        <span>Applications</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            QUICK OVERVIEW
+                        </span>
+
+                        <h2>
+                            Placement Status
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notification-item">
+
+                    <div class="notification-icon">
+                        📈
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Placement Rate
+                        </h3>
+
+                        <p>
+                            Current placement performance
+                        </p>
+
+                        <small>
+                            78% this academic year
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notification-item">
+
+                    <div class="notification-icon">
+                        📅
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Upcoming Drives
+                        </h3>
+
+                        <p>
+                            Placement drives scheduled
+                        </p>
+
+                        <small>
+                            8 upcoming
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notification-item">
+
+                    <div class="notification-icon">
+                        ⚠️
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Pending Reviews
+                        </h3>
+
+                        <p>
+                            Applications need attention
+                        </p>
+
+                        <small>
+                            17 pending
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <script>
+
+        function logout() {
+
+            window.location.href =
+                "../index.html";
+
+        }
+
+    </script>
+<script>
+
+    function openStudents() {
+
+        window.location.href =
+            "../pages/admin-students.html";
+
+    }
+</script>
+<script>
+    function openCompanies() {
+
+    window.location.href =
+        "../pages/admin-companies.html";
+
+}
+</script>
+<script>
+    function openJobOpenings() {
+
+    window.location.href =
+        "../pages/admin-job-openings.html";
+
+}
+</script>
+<script>
+    function openPlacementDrives() {
+
+    window.location.href =
+        "../pages/admin-placement-drives.html";
+
+}
+</script>
+<script>
+    function openAdminApplications() {
+
+    window.location.href =
+        "../pages/admin-applications.html";
+
+}
+</script>
+<script>
+    function openAdminNotifications() {
+
+    window.location.href =
+        "../pages/admin-notifications.html";
+
+}
+</script>
+</body>
+
+</html>

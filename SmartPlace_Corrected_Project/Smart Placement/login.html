@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | Portal Login</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+
+        <div class="grid"></div>
+
+    </div>
+
+
+    <!-- Login Page -->
+    <main class="login-page">
+
+        <!-- Back Button -->
+        <a href="index.html" class="back-button">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to SmartPlace
+        </a>
+
+
+        <!-- Login Card -->
+        <section class="login-card">
+
+            <!-- Logo -->
+            <div class="brand">
+
+                <div class="brand-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div>
+                    <h1>Smart<span>Place</span></h1>
+                    <p>Campus Placement Ecosystem</p>
+                </div>
+
+            </div>
+
+
+            <!-- Portal Heading -->
+            <div class="login-heading">
+
+                <span class="login-label">
+                    SECURE PORTAL ACCESS
+                </span>
+
+                <h2 id="portalTitle">
+                    Student Login
+                </h2>
+
+                <p id="portalDescription">
+                    Sign in to access your placement opportunities.
+                </p>
+
+            </div>
+
+
+            <!-- Login Form -->
+            <form id="loginForm" novalidate>
+
+                <!-- Email -->
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                        >
+
+                    </div>
+
+                    <small class="error-message"
+                           id="emailError"></small>
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="form-group">
+
+                    <div class="label-row">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <span class="required-text">
+                            Required
+                        </span>
+
+                    </div>
+
+
+                    <div class="input-box password-box">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                        >
+
+                        <!-- Eye Button -->
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="passwordToggle"
+                            aria-label="Show password"
+                        >
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+
+                    </div>
+
+                    <small class="error-message"
+                           id="passwordError"></small>
+
+
+                    <!-- Password Requirements -->
+                    <div class="password-requirements"
+                         id="passwordRequirements">
+
+                        <p>Password must contain:</p>
+
+                        <div class="requirement"
+                             id="lengthRule">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <span>At least 6 characters</span>
+                        </div>
+
+                        <div class="requirement"
+                             id="uppercaseRule">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <span>One uppercase letter</span>
+                        </div>
+
+                        <div class="requirement"
+                             id="lowercaseRule">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <span>One lowercase letter</span>
+                        </div>
+
+                        <div class="requirement"
+                             id="numberRule">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <span>One number</span>
+                        </div>
+
+                        <div class="requirement"
+                             id="specialRule">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <span>One special character</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Confirm Password -->
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="input-box password-box">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Re-enter your password"
+                            autocomplete="new-password"
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="confirmPasswordToggle"
+                            aria-label="Show confirm password"
+                        >
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+
+                    </div>
+
+                    <small class="error-message"
+                           id="confirmPasswordError"></small>
+
+                </div>
+
+
+                <!-- Remember -->
+                <div class="form-options">
+
+                    <label class="remember">
+
+                        <input type="checkbox"
+                               id="rememberMe">
+
+                        <span>
+                            Remember me
+                        </span>
+
+                    </label>
+
+                    <button type="button"
+                            class="forgot-button"
+                            id="forgotPassword">
+                        Forgot password?
+                    </button>
+
+                </div>
+
+
+                <!-- Login Button -->
+                <button
+                    type="submit"
+                    class="login-button"
+                    id="loginButton"
+                >
+
+                    <span>Continue to Portal</span>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+
+            <!-- Security Notice -->
+            <div class="security-note">
+
+                <i class="fa-solid fa-shield-check"></i>
+
+                <span>
+                    Your account information is protected by
+                    secure authentication.
+                </span>
+
+            </div>
+
+
+            <!-- Demo Note -->
+            <p class="demo-note">
+                Frontend demo mode • Backend authentication will be connected later
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Toast -->
+    <div class="login-toast" id="loginToast">
+
+        <div class="toast-icon">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <div>
+            <strong id="loginToastTitle">
+                SmartPlace
+            </strong>
+
+            <p id="loginToastMessage">
+                Welcome!
+            </p>
+        </div>
+
+        <button type="button"
+                id="closeLoginToast">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <!-- Login JavaScript -->
+    <script src="js/login.js"></script>
+
+</body>
+</html>

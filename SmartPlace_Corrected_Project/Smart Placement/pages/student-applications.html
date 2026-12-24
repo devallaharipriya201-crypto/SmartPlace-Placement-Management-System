@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | My Applications</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-background">
+
+        <div class="dashboard-glow glow-purple"></div>
+        <div class="dashboard-glow glow-cyan"></div>
+
+    </div>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="welcome-small">
+                    STUDENT PORTAL
+                </p>
+
+                <h1>
+                    My Applications 📋
+                </h1>
+
+                <p class="header-description">
+                    Track the jobs and placement opportunities you have applied for.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <section class="dashboard-card">
+
+            <span class="section-label">
+                APPLICATIONS
+            </span>
+
+            <h2>
+                My Job Applications
+            </h2>
+
+            <br>
+
+
+            <!-- APPLICATION 1 -->
+
+            <div class="application-card">
+
+                <h3>
+                    Software Developer
+                </h3>
+
+                <p>
+                    ABC Technologies
+                </p>
+
+                <p>
+                    📍 Hyderabad
+                </p>
+
+                <p>
+                    Applied on: 04 October 2026
+                </p>
+
+                <span class="application-status pending">
+                    Application Submitted
+                </span>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- APPLICATION 2 -->
+
+            <div class="application-card">
+
+                <h3>
+                    Java Developer
+                </h3>
+
+                <p>
+                    TechNova Solutions
+                </p>
+
+                <p>
+                    📍 Bangalore
+                </p>
+
+                <p>
+                    Applied on: 02 October 2026
+                </p>
+
+                <span class="application-status shortlisted">
+                    Shortlisted
+                </span>
+
+            </div>
+
+
+            <br>
+
+
+            <!-- BACK BUTTON -->
+
+            <button
+                onclick="goBack()"
+                style="
+                    padding:12px 22px;
+                    border:none;
+                    border-radius:10px;
+                    cursor:pointer;
+                ">
+
+                ← Back to Dashboard
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        function goBack() {
+
+            window.location.href =
+                "../dashboards/student-dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

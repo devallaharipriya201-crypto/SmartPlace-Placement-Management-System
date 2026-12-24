@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlace | College Placement Assistance</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <div class="gradient-orb orb-one"></div>
+        <div class="gradient-orb orb-two"></div>
+        <div class="gradient-orb orb-three"></div>
+
+        <div class="grid-lines"></div>
+
+        <span class="floating-icon icon-one">
+            <i class="fa-solid fa-code"></i>
+        </span>
+
+        <span class="floating-icon icon-two">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </span>
+
+        <span class="floating-icon icon-three">
+            <i class="fa-solid fa-briefcase"></i>
+        </span>
+
+        <span class="floating-icon icon-four">
+            <i class="fa-solid fa-chart-line"></i>
+        </span>
+
+        <span class="floating-icon icon-five">
+            <i class="fa-solid fa-lightbulb"></i>
+        </span>
+    </div>
+
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-mark">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div class="logo-text">
+                <strong>Smart<span>Place</span></strong>
+                <small>Campus Career Hub</small>
+            </div>
+        </div>
+
+
+        <nav class="navigation">
+            <a href="#home" class="active">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+
+        <button class="get-started" onclick="showLoginMessage()">
+            Get Started
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </header>
+
+
+    <!-- Main -->
+    <main id="home">
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="top-badge">
+                    <span class="pulse-dot"></span>
+                    Smart Campus Placement Ecosystem
+                </div>
+
+
+                <h1>
+                    Connect Your
+                    <span>Skills</span>
+                    With Your
+                    <span class="gradient-text">Future.</span>
+                </h1>
+
+
+                <p class="hero-description">
+                    A dedicated college placement assistance platform that
+                    connects students, placement administrators and recruiters
+                    in one smart ecosystem.
+                </p>
+
+
+                <div class="hero-highlights">
+
+                    <div>
+                        <i class="fa-solid fa-bullseye"></i>
+                        <span>Skill Matching</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>Smart Recommendations</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-bell"></i>
+                        <span>Instant Notifications</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Portal Section -->
+            <div class="portal-section">
+
+                <div class="portal-heading">
+                    <span>CHOOSE YOUR PORTAL</span>
+                    <h2>Where do you belong?</h2>
+                </div>
+
+
+                <div class="portal-container">
+
+
+                    <!-- Student -->
+                    <article class="portal-card student-card">
+
+                        <div class="card-top">
+
+                            <div class="portal-icon">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+
+                            <span class="card-number">01</span>
+
+                        </div>
+
+
+                        <div class="portal-info">
+
+                            <span class="portal-type">
+                                STUDENT PORTAL
+                            </span>
+
+                            <h3>
+                                Build Your
+                                <strong>Career</strong>
+                            </h3>
+
+                            <p>
+                                Create your profile, showcase your skills,
+                                discover opportunities and track your
+                                placement journey.
+                            </p>
+
+                        </div>
+
+
+                        <div class="card-features">
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Skill Match
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Recommendations
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Application Tracking
+                            </span>
+
+                        </div>
+
+
+                        <button class="portal-button student-button"
+                                onclick="openPortal('Student')">
+
+                            Enter Student Portal
+
+                            <span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </button>
+
+                    </article>
+
+
+
+                    <!-- Admin -->
+                    <article class="portal-card admin-card">
+
+                        <div class="card-top">
+
+                            <div class="portal-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+
+                            <span class="card-number">02</span>
+
+                        </div>
+
+
+                        <div class="portal-info">
+
+                            <span class="portal-type">
+                                ADMINISTRATIVE PORTAL
+                            </span>
+
+                            <h3>
+                                Manage
+                                <strong>Placements</strong>
+                            </h3>
+
+                            <p>
+                                Manage students, companies, placement drives,
+                                opportunities and campus recruitment activities.
+                            </p>
+
+                        </div>
+
+
+                        <div class="card-features">
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Student Management
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Drive Management
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Placement Analytics
+                            </span>
+
+                        </div>
+
+
+                        <button class="portal-button admin-button"
+                                onclick="openPortal('Administrative')">
+
+                            Enter Admin Portal
+
+                            <span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </button>
+
+                    </article>
+
+
+
+                    <!-- Recruiter -->
+                    <article class="portal-card recruiter-card">
+
+                        <div class="card-top">
+
+                            <div class="portal-icon">
+                                <i class="fa-solid fa-building"></i>
+                            </div>
+
+                            <span class="card-number">03</span>
+
+                        </div>
+
+
+                        <div class="portal-info">
+
+                            <span class="portal-type">
+                                RECRUITER PORTAL
+                            </span>
+
+                            <h3>
+                                Discover
+                                <strong>Talent</strong>
+                            </h3>
+
+                            <p>
+                                Find suitable student profiles, create job
+                                opportunities and manage recruitment activities.
+                            </p>
+
+                        </div>
+
+
+                        <div class="card-features">
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Talent Discovery
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Skill Matching
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Candidate Management
+                            </span>
+
+                        </div>
+
+
+                        <button class="portal-button recruiter-button"
+                                onclick="openPortal('Recruiter')">
+
+                            Enter Recruiter Portal
+
+                            <span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Features -->
+        <section class="features" id="features">
+
+            <div class="section-title">
+
+                <span>SMART FEATURES</span>
+
+                <h2>
+                    More Than Just a
+                    <strong>Placement Portal</strong>
+                </h2>
+
+                <p>
+                    Designed specifically for the college placement ecosystem.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon purple">
+                        <i class="fa-solid fa-chart-simple"></i>
+                    </div>
+
+                    <h3>Skill Match Percentage</h3>
+
+                    <p>
+                        Understand how closely your skills match an opportunity
+                        instead of simply showing an eligible or not-eligible message.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon blue">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+
+                    <h3>Smart Recommendations</h3>
+
+                    <p>
+                        Discover opportunities and skill-improvement suggestions
+                        based on your profile.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon pink">
+                        <i class="fa-solid fa-bell"></i>
+                    </div>
+
+                    <h3>Smart Notifications</h3>
+
+                    <p>
+                        Receive updates about placement drives, deadlines,
+                        applications and important campus announcements.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon green">
+                        <i class="fa-solid fa-route"></i>
+                    </div>
+
+                    <h3>Placement Journey</h3>
+
+                    <p>
+                        Follow your applications, assessments, interviews and
+                        selection progress from one place.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon orange">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+
+                    <h3>Secure Verification</h3>
+
+                    <p>
+                        Modern verification interface with OTP-based authentication
+                        planned for the connected backend.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon cyan">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+
+                    <h3>Responsive Experience</h3>
+
+                    <p>
+                        Designed to work smoothly across laptops, tablets and
+                        mobile devices.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- About -->
+        <section class="about" id="about">
+
+            <div class="about-content">
+
+                <span>ABOUT SMARTPLACE</span>
+
+                <h2>
+                    One Campus.
+                    <span>One Smart Ecosystem.</span>
+                </h2>
+
+                <p>
+                    SmartPlace is designed specifically for college placement
+                    assistance. It brings students, placement administrators
+                    and recruiters together while helping students understand
+                    their skill compatibility and discover opportunities.
+                </p>
+
+            </div>
+
+
+            <div class="about-stats">
+
+                <div>
+                    <strong>3</strong>
+                    <span>Connected Portals</span>
+                </div>
+
+                <div>
+                    <strong>360°</strong>
+                    <span>Placement Assistance</span>
+                </div>
+
+                <div>
+                    <strong>∞</strong>
+                    <span>Growth Opportunities</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            SmartPlace
+        </div>
+
+        <p>
+            Smart Placement Assistance & Management System
+        </p>
+
+        <span>
+            © 2026 SmartPlace
+        </span>
+
+    </footer>
+
+
+
+    <!-- Notification -->
+    <div class="toast" id="toast">
+
+        <div class="toast-icon">
+            <i class="fa-solid fa-circle-info"></i>
+        </div>
+
+        <div>
+            <strong id="toast-title">SmartPlace</strong>
+            <p id="toast-message">Welcome!</p>
+        </div>
+
+        <button onclick="closeToast()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

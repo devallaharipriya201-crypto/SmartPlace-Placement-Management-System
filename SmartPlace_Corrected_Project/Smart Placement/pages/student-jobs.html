@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Jobs | SmartPlace</title>
+    <link rel="stylesheet" href="../css/student-jobs.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <main class="jobs-page">
+        <header class="topbar">
+            <a class="brand" href="../dashboards/student-dashboard.html">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Smart<span>Place</span>
+            </a>
+            <a class="back-button" href="../dashboards/student-dashboard.html">
+                <i class="fa-solid fa-arrow-left"></i> Dashboard
+            </a>
+        </header>
+
+        <section class="page-heading">
+            <p class="eyebrow">STUDENT PORTAL</p>
+            <h1>Find Your Next Opportunity</h1>
+            <p>Search placement opportunities that match your skills and goals.</p>
+        </section>
+
+        <section class="search-panel">
+            <label for="jobSearch">Search jobs</label>
+            <div class="search-row">
+                <input id="jobSearch" type="search"
+                    placeholder="Job title, company, or skill">
+                <button id="searchButton" type="button">
+                    <i class="fa-solid fa-magnifying-glass"></i> Search
+                </button>
+            </div>
+
+            
+<label for="locationFilter">Location</label>
+<select id="locationFilter">
+    <option value="">All locations</option>
+    <option value="remote">Remote</option>
+    <option value="hyderabad">Hyderabad</option>
+    <option value="bengaluru">Bengaluru</option>
+    <option value="chennai">Chennai</option>
+    <option value="pune">Pune</option>
+</select>
+
+<div class="filter-grid">
+    <div class="filter-group">
+        <label for="companyFilter">Company</label>
+        <select id="companyFilter">
+            <option value="">All companies</option>
+            <option value="technova solutions">TechNova Solutions</option>
+            <option value="pixelcraft technologies">PixelCraft Technologies</option>
+            <option value="cloudcore systems">CloudCore Systems</option>
+            <option value="brightpath digital">BrightPath Digital</option>
+            <option value="qualitynest">QualityNest</option>
+        </select>
+    </div>
+
+    <div class="filter-group">
+        <label for="jobTypeFilter">Job Type</label>
+        <select id="jobTypeFilter">
+            <option value="">All job types</option>
+            <option value="full-time">Full-time</option>
+            <option value="internship">Internship</option>
+            <option value="trainee">Trainee</option>
+        </select>
+    </div>
+</div>
+
+        </section>
+
+        <section class="results-heading">
+            <h2>Available Opportunities</h2>
+            <p id="resultCount" aria-live="polite"></p>
+        </section>
+
+        <section id="jobList" class="job-list" aria-live="polite"></section>
+
+        <footer>
+            © 2026 SmartPlace · Your journey to a successful career.
+        </footer>
+    </main>
+
+    <script src="../js/student-jobs.js"></script>
+</body>
+</html>
