@@ -222,18 +222,30 @@ function renderJobs(jobs) {
             alert("This is a frontend demo. Application submission will be connected in a later step.");
         });
 
-        card.append(
-            title,
-            company,
-            eligibilityStatus,
-            eligibilityDetails,
-            meta,
-            salary,
-            requirements,
-            skills,
-            description,
-            applyButton
-        );
+        // Create an expandable section for complete job information.
+const jobDetails = document.createElement("details");
+jobDetails.className = "job-details";
+
+const detailsSummary = document.createElement("summary");
+detailsSummary.textContent = "View Full Details";
+
+jobDetails.append(
+    detailsSummary,
+    description,
+    requirements,
+    skills,
+    eligibilityDetails
+);
+
+card.append(
+    title,
+    company,
+    eligibilityStatus,
+    meta,
+    salary,
+    jobDetails,
+    applyButton
+);
         jobList.appendChild(card);
     });
 }
