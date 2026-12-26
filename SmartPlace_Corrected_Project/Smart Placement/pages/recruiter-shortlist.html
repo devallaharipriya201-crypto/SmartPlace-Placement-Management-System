@@ -2,396 +2,50 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SmartPlace | Shortlist & Reject</title>
-
-    <link rel="stylesheet"
-          href="../css/dashboard.css">
-
+    <link rel="stylesheet" href="../css/dashboard.css">
 </head>
 
 <body>
-
     <div class="dashboard-background">
-
         <div class="dashboard-glow glow-purple"></div>
         <div class="dashboard-glow glow-cyan"></div>
-
     </div>
 
-
     <main class="dashboard-main">
-
-
-        <!-- HEADER -->
-
         <header class="dashboard-header">
-
             <div>
-
-                <p class="welcome-small">
-                    RECRUITER PORTAL
-                </p>
-
-                <h1>
-                    Shortlist / Reject
-                </h1>
-
+                <p class="welcome-small">RECRUITER PORTAL</p>
+                <h1>Shortlist / Reject</h1>
                 <p class="header-description">
-                    Review applicants and update their recruitment status.
+                    Review student applications and update their recruitment status.
                 </p>
-
             </div>
-
         </header>
 
-
-        <!-- APPLICATION REVIEW -->
-
         <section class="dashboard-card">
-
-            <span class="section-label">
-                CANDIDATE DECISIONS
-            </span>
-
-            <h2>
-                Review Candidates
-            </h2>
-
+            <span class="section-label">CANDIDATE DECISIONS</span>
+            <h2>Review Candidates</h2>
             <br>
 
-
-            <!-- CANDIDATE 1 -->
-
-            <div class="recruiter-decision-card">
-
-                <h3>
-                    Rahul Kumar
-                </h3>
-
-                <p>
-                    💼 Position:
-                    Java Developer
-                </p>
-
-                <p>
-                    🎓 CGPA:
-                    8.7
-                </p>
-
-                <p>
-                    💻 Skills:
-                    Java, SQL, DSA
-                </p>
-
-                <p>
-                    📄 Resume:
-                    Available
-                </p>
-
-                <span
-                    id="status-rahul"
-                    class="decision-status pending">
-
-                    Pending Review
-
-                </span>
-
-                <br>
-
-                <button
-                    onclick="viewCandidate('Rahul Kumar')">
-
-                    View
-
-                </button>
-
-                <button
-                    onclick="shortlistCandidate('rahul')">
-
-                    Shortlist
-
-                </button>
-
-                <button
-                    onclick="rejectCandidate('rahul')">
-
-                    Reject
-
-                </button>
-
+            <div id="recruiterApplicationsContainer">
+                <p>Loading applications...</p>
             </div>
 
-
-            <br>
-
-
-            <!-- CANDIDATE 2 -->
-
-            <div class="recruiter-decision-card">
-
-                <h3>
-                    Priya Sharma
-                </h3>
-
-                <p>
-                    💼 Position:
-                    Software Developer
-                </p>
-
-                <p>
-                    🎓 CGPA:
-                    9.1
-                </p>
-
-                <p>
-                    💻 Skills:
-                    Java, C++, DSA
-                </p>
-
-                <p>
-                    📄 Resume:
-                    Available
-                </p>
-
-                <span
-                    id="status-priya"
-                    class="decision-status pending">
-
-                    Pending Review
-
-                </span>
-
-                <br>
-
-                <button
-                    onclick="viewCandidate('Priya Sharma')">
-
-                    View
-
-                </button>
-
-                <button
-                    onclick="shortlistCandidate('priya')">
-
-                    Shortlist
-
-                </button>
-
-                <button
-                    onclick="rejectCandidate('priya')">
-
-                    Reject
-
-                </button>
-
-            </div>
-
-
-            <br>
-
-
-            <!-- CANDIDATE 3 -->
-
-            <div class="recruiter-decision-card">
-
-                <h3>
-                    Arjun Reddy
-                </h3>
-
-                <p>
-                    💼 Position:
-                    Frontend Developer
-                </p>
-
-                <p>
-                    🎓 CGPA:
-                    8.4
-                </p>
-
-                <p>
-                    💻 Skills:
-                    HTML, CSS, JavaScript
-                </p>
-
-                <p>
-                    📄 Resume:
-                    Available
-                </p>
-
-                <span
-                    id="status-arjun"
-                    class="decision-status pending">
-
-                    Pending Review
-
-                </span>
-
-                <br>
-
-                <button
-                    onclick="viewCandidate('Arjun Reddy')">
-
-                    View
-
-                </button>
-
-                <button
-                    onclick="shortlistCandidate('arjun')">
-
-                    Shortlist
-
-                </button>
-
-                <button
-                    onclick="rejectCandidate('arjun')">
-
-                    Reject
-
-                </button>
-
-            </div>
-
-
-            <br>
-
-
-            <!-- CANDIDATE 4 -->
-
-            <div class="recruiter-decision-card">
-
-                <h3>
-                    Sneha Reddy
-                </h3>
-
-                <p>
-                    💼 Position:
-                    Java Developer
-                </p>
-
-                <p>
-                    🎓 CGPA:
-                    8.9
-                </p>
-
-                <p>
-                    💻 Skills:
-                    Java, Spring, MySQL
-                </p>
-
-                <p>
-                    📄 Resume:
-                    Available
-                </p>
-
-                <span
-                    id="status-sneha"
-                    class="decision-status shortlisted">
-
-                    Shortlisted
-
-                </span>
-
-                <br>
-
-                <button
-                    onclick="viewCandidate('Sneha Reddy')">
-
-                    View
-
-                </button>
-
-                <button
-                    onclick="shortlistCandidate('sneha')">
-
-                    Shortlist
-
-                </button>
-
-                <button
-                    onclick="rejectCandidate('sneha')">
-
-                    Reject
-
-                </button>
-
-            </div>
-
-
-            <br>
-
-
-            <!-- BACK BUTTON -->
-
-            <button
-                onclick="goBack()">
-
+            <button onclick="goBack()">
                 ← Back to Recruiter Dashboard
-
             </button>
-
         </section>
-
     </main>
 
-
+    <script src="../js/recruiter-shortlist.js"></script>
     <script>
-
-        function viewCandidate(name) {
-
-            alert(
-                "Viewing profile of " + name
-            );
-
-        }
-
-
-        function shortlistCandidate(candidate) {
-
-            const status =
-                document.getElementById(
-                    "status-" + candidate
-                );
-
-            status.textContent =
-                "Shortlisted";
-
-            status.className =
-                "decision-status shortlisted";
-
-        }
-
-
-        function rejectCandidate(candidate) {
-
-            const status =
-                document.getElementById(
-                    "status-" + candidate
-                );
-
-            status.textContent =
-                "Rejected";
-
-            status.className =
-                "decision-status rejected";
-
-        }
-
-
         function goBack() {
-
-            window.location.href =
-                "../dashboards/recruiter-dashboard.html";
-
+            window.location.href = "../dashboards/recruiter-dashboard.html";
         }
-
     </script>
-
 </body>
 
 </html>
