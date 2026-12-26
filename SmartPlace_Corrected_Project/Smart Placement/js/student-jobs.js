@@ -61,7 +61,7 @@ const sampleJobs = [
 ];
 
 const STUDENT_PROFILE_KEY = "smartplaceStudentProfile";
-
+const APPLICATIONS_KEY = "smartplaceApplications";
 function normalizeSkill(skill) {
     return String(skill || "")
         .trim()
@@ -219,8 +219,82 @@ function renderJobs(jobs) {
         applyButton.type = "button";
         applyButton.textContent = "Apply";
         applyButton.addEventListener("click", () => {
-            alert("This is a frontend demo. Application submission will be connected in a later step.");
-        });
+
+    // Check whether the student is eligible.
+    if (!eligibility.eligible) {
+        alert("You are not eligible to apply for this job.");
+        return;
+    }
+
+    try {
+        // Get the student's saved profile.
+        const profile = JSON.parse(
+            localStorage.getItem(STUDENT_PROFILE_KEY)
+        );
+
+        if (!profile || !profile["Full Name"] || !profile["Email Address"]) {
+            alert("Please complete your Student Profile before applying.");
+            return;
+        }
+
+        // Get existing applications.
+        const applications = JSON.parse(
+            localStorage.getItem(APPLICATIONS_KEY) || "[]"
+        );
+// Check whether the student has already applied for this job.
+const alreadyApplied = applications.some(application =>
+    application.studentEmail?.toLowerCase().trim() ===
+        profile["Email Address"].toLowerCase().trim() &&
+    application.jobTitle?.toLowerCase().trim() ===
+        job.title.toLowerCase().trim() &&
+    application.company?.toLowerCase().trim() ===
+        job.company.toLowerCase().trim()
+);
+
+// Stop duplicate applications.
+if (alreadyApplied) {
+    alert("You have already applied for this job.");
+    return;
+}
+        // Create a new application.
+        // Create a unique application record.
+const application = {
+    applicationId: "APP-" + Date.now(),
+
+    jobTitle: job.title,
+    company: job.company,
+    location: job.location,
+    salary: job.salary,
+
+    studentName: profile["Full Name"],
+    studentEmail: profile["Email Address"],
+
+    appliedAt: new Date().toISOString(),
+
+    status: "Applied"
+};
+
+// Save the application.
+applications.push(application);
+
+localStorage.setItem(
+    APPLICATIONS_KEY,
+    JSON.stringify(applications)
+);
+
+        alert(
+    "APPLICATION SUBMITTED SUCCESSFULLY!\n\n" +
+    "Application ID: " + application.applicationId + "\n" +
+    "Job Role: " + application.jobTitle + "\n" +
+    "Company: " + application.company + "\n" +
+    "Status: " + application.status
+);
+
+    } catch (error) {
+        console.error("Application error:", error);
+        alert("Unable to submit your application. Please try again.");
+    }
+});
 
         // Create an expandable section for complete job information.
 const jobDetails = document.createElement("details");
