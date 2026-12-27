@@ -90,13 +90,19 @@ function loadRecruiterApplications() {
                 <p>📅 Applied on: ${escapeHTML(appliedDate)}</p>
 
                 <span class="decision-status ${statusClass}">${escapeHTML(status)}</span>
-                <br>
-                <button type="button" data-action="shortlist" data-application-id="${id}">
-                    Shortlist
-                </button>
-                <button type="button" data-action="reject" data-application-id="${id}">
-                    Reject
-                </button>
+                <br><br>
+                <label for="status-${id}">Update Application Status:</label>
+                <select
+                    id="status-${id}"
+                    data-action="update-status"
+                    data-application-id="${id}"
+                >
+                    <option value="Applied" ${status === "Applied" ? "selected" : ""}>Applied</option>
+                    <option value="Under Review" ${status === "Under Review" ? "selected" : ""}>Under Review</option>
+                    <option value="Shortlisted" ${status === "Shortlisted" ? "selected" : ""}>Shortlisted</option>
+                    <option value="Selected" ${status === "Selected" ? "selected" : ""}>Selected</option>
+                    <option value="Rejected" ${status === "Rejected" ? "selected" : ""}>Rejected</option>
+                </select>
             </div>
             <br>
         `;
@@ -104,6 +110,14 @@ function loadRecruiterApplications() {
 }
 
 function updateApplicationStatus(applicationId, newStatus) {
+    const allowedStatuses = ["Applied", "Under Review", "Shortlisted", "Selected", "Rejected"];
+
+    if (!allowedStatuses.includes(newStatus)) {
+        alert("Invalid application status.");
+        loadRecruiterApplications();
+        return;
+    }
+
     const applications = ensureApplicationIds(readApplications());
     const application = applications.find(item =>
         item && String(item.applicationId) === String(applicationId)
@@ -121,16 +135,17 @@ function updateApplicationStatus(applicationId, newStatus) {
     alert(`Application status updated to ${newStatus}.`);
 }
 
-document.addEventListener("click", event => {
-    const button = event.target.closest("button[data-action][data-application-id]");
-    if (!button) return;
+document.addEventListener("change", event => {
+    const statusSelect = event.target.closest(
+        'select[data-action="update-status"][data-application-id]'
+    );
 
-    const applicationId = button.dataset.applicationId;
-    if (button.dataset.action === "shortlist") {
-        updateApplicationStatus(applicationId, "Shortlisted");
-    } else if (button.dataset.action === "reject") {
-        updateApplicationStatus(applicationId, "Rejected");
-    }
+    if (!statusSelect) return;
+
+    const applicationId = statusSelect.dataset.applicationId;
+    const newStatus = statusSelect.value;
+
+    updateApplicationStatus(applicationId, newStatus);
 });
 
 document.addEventListener("DOMContentLoaded", loadRecruiterApplications);
