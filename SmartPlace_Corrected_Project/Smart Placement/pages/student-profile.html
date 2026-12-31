@@ -7,7 +7,6 @@
     <title>Student Profile | SmartPlace</title>
 
     <link rel="stylesheet" href="../css/student-profile.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
@@ -291,7 +290,7 @@
         </footer>
 
     </div>
-
+<script src="../js/document-storage.js"></script>
     <script>
 "use strict";
 
@@ -491,7 +490,7 @@ function enableEditProfile() {
     button.after(cancel);
 }
 
-function saveProfile() {
+async function saveProfile() {
     const profile = getProfile();
     const inputs = document.querySelectorAll(".profile-input");
 
@@ -523,6 +522,18 @@ function saveProfile() {
         alert("Active backlogs must be a whole number of 0 or more."); return;
     }
 
+    const resumeInput = document.getElementById("resumeFile");
+    const certificateInput = document.getElementById("certificationFiles");
+    const resumeFile = resumeInput?.files?.[0] || null;
+    const certificateFiles = Array.from(certificateInput?.files || []);
+
+    if (resumeFile && resumeFile.type !== "application/pdf" && !resumeFile.name.toLowerCase().endsWith(".pdf")) {
+        alert("Please choose a PDF file for your resume."); return;
+    }
+    if (certificateFiles.some(file => file.type !== "application/pdf" && !file.name.toLowerCase().endsWith(".pdf"))) {
+        alert("Please choose PDF files for your certifications."); return;
+    }
+
     inputs.forEach(input => {
         const label = input.dataset.label;
         profile[label] = label === "Phone Number"
@@ -533,31 +544,35 @@ function saveProfile() {
         profile[textarea.dataset.label] = textarea.value.trim();
     });
 
-    const resumeInput = document.getElementById("resumeFile");
-    if (resumeInput?.files?.length) {
-        const file = resumeInput.files[0];
-        if (!file.name.toLowerCase().endsWith(".pdf")) {
-            alert("Please choose a PDF file for your resume."); return;
-        }
-        profile["Resume PDF"] = file.name;
-    }
-
-    const certificateInput = document.getElementById("certificationFiles");
-    if (certificateInput?.files?.length) {
-        const files = Array.from(certificateInput.files);
-        if (files.some(file => !file.name.toLowerCase().endsWith(".pdf"))) {
-            alert("Please choose PDF files for your certifications."); return;
-        }
-        profile["Certification PDFs"] = files.map(file => file.name).join(", ");
-    }
+    const normalizedEmail = email.toLowerCase().trim();
 
     try {
+        // Save a newly selected resume. If no new file was selected, keep the existing document ID.
+        if (resumeFile) {
+            const resumeId = "resume-" + normalizedEmail;
+            await saveUploadedDocument(resumeId, resumeFile);
+            profile["Resume PDF"] = resumeFile.name;
+            profile["Resume Document ID"] = resumeId;
+        }
+
+        // Save newly selected certificates and preserve previously saved IDs when no new files are selected.
+        if (certificateFiles.length > 0) {
+            const certificationIds = [];
+            for (let i = 0; i < certificateFiles.length; i++) {
+                const certificationId = "certificate-" + normalizedEmail + "-" + i;
+                await saveUploadedDocument(certificationId, certificateFiles[i]);
+                certificationIds.push(certificationId);
+            }
+            profile["Certification PDFs"] = certificateFiles.map(file => file.name).join(", ");
+            profile["Certification Document IDs"] = certificationIds;
+        }
+
         localStorage.setItem(STORAGE_KEY, JSON.stringify(profile));
         alert("Profile saved successfully!");
         window.location.reload();
     } catch (error) {
-        console.error("Unable to save profile:", error);
-        alert("Unable to save your profile in this browser. Please try again.");
+        console.error("Unable to save profile documents:", error);
+        alert("Your profile could not be saved completely. Please check that you are using Live Server and try again. Details: " + (error.message || "Unknown storage error"));
     }
 }
 

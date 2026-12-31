@@ -28,9 +28,43 @@
         <section class="dashboard-card">
             <span class="section-label">CANDIDATE DECISIONS</span>
             <h2>Review Candidates</h2>
-            <br>
 
-            <div id="recruiterApplicationsContainer">
+<p id="recruiterCandidateCount">
+    Total Candidates: 0
+</p>
+
+<br>
+<div id="candidateStatusSummary"></div>
+
+<br>
+<!-- Recruiter Candidate Search and Filters -->
+
+<div class="application-filters">
+
+    <input
+        type="text"
+        id="recruiterCandidateSearch"
+        placeholder="Search by student name, email or job title..."
+    >
+
+    <select id="recruiterCompanyFilter">
+        <option value="all">All Companies</option>
+    </select>
+
+    <select id="recruiterStatusFilter">
+        <option value="all">All Application Statuses</option>
+        <option value="Applied">Applied</option>
+        <option value="Under Review">Under Review</option>
+        <option value="Shortlisted">Shortlisted</option>
+        <option value="Selected">Selected</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+
+</div>
+
+<br>
+
+<div id="recruiterApplicationsContainer">
                 <p>Loading applications...</p>
             </div>
 
@@ -39,7 +73,32 @@
             </button>
         </section>
     </main>
+<!-- Candidate Profile Modal -->
+<div id="candidateProfileModal"
+     style="display:none; position:fixed; inset:0;
+     background:rgba(0,0,0,0.75); z-index:1000;
+     justify-content:center; align-items:center; padding:20px;">
 
+    <div style="background:#1e1b35; color:white;
+         padding:30px; border-radius:16px;
+         width:100%; max-width:600px;
+         max-height:85vh; overflow-y:auto;">
+
+        <h2>Candidate Profile</h2>
+
+        <div id="candidateProfileContent">
+            Loading candidate profile...
+        </div>
+
+        <br>
+
+        <button type="button" onclick="closeCandidateProfile()">
+            Close
+        </button>
+
+    </div>
+</div>
+    <script src="../js/document-storage.js"></script>
     <script src="../js/recruiter-shortlist.js"></script>
     <script>
         function goBack() {
